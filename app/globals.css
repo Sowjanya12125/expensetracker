@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #101820;
+  --ink-2: #171f29;
+  --paper: #ece6d6;
+  --paper-dim: #a9a596;
+  --brass: #c9a24b;
+  --brass-soft: #8a7238;
+  --good: #5aa87a;
+  --bad: #c46a5b;
+  --line: #2a3340;
+
+  --font-display: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", "JetBrains Mono", Menlo, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-body);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+::selection {
+  background: var(--brass);
+  color: var(--ink);
+}
+
+.leader {
+  flex: 1;
+  border-bottom: 1px dotted var(--line);
+  margin: 0 0.6rem;
+  transform: translateY(-4px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .fade-in {
+    animation: fadeIn 0.4s ease-out both;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+input:focus-visible,
+select:focus-visible,
+button:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 2px;
+}

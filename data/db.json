@@ -1,0 +1,60 @@
+{
+  "expenses": [
+    {
+      "id": "2",
+      "title": "Metro pass",
+      "amount": 40,
+      "category": "Transport",
+      "date": "2026-07-01",
+      "createdAt": "2026-07-01T09:05:00.000Z"
+    },
+    {
+      "id": "5",
+      "title": "Movie night",
+      "amount": 22,
+      "category": "Entertainment",
+      "date": "2026-06-27",
+      "createdAt": "2026-06-27T09:00:00.000Z"
+    },
+    {
+      "id": "6",
+      "title": "Pharmacy",
+      "amount": 18.75,
+      "category": "Health",
+      "date": "2026-06-25",
+      "createdAt": "2026-06-25T09:00:00.000Z"
+    },
+    {
+      "id": "7",
+      "title": "New headphones",
+      "amount": 89.99,
+      "category": "Shopping",
+      "date": "2026-06-22",
+      "createdAt": "2026-06-22T09:00:00.000Z"
+    },
+    {
+      "title": "date night",
+      "amount": 2000,
+      "category": "Food",
+      "date": "2026-07-04",
+      "id": "6ba569fc-e491-46d7-9341-9b4bd49dca73",
+      "createdAt": "2026-07-04T06:48:07.673Z"
+    },
+    {
+      "title": "thifting",
+      "amount": 1000,
+      "category": "Shopping",
+      "date": "2026-06-03",
+      "id": "a601662b-fe9d-4261-8c44-e5e2ade62bfd",
+      "createdAt": "2026-07-04T06:49:17.402Z"
+    },
+    {
+      "title": "snacks",
+      "amount": 140.56,
+      "category": "Food",
+      "date": "2026-04-23",
+      "id": "b1b12267-dd1c-44d7-a1b6-fd996086b726",
+      "createdAt": "2026-07-04T06:50:10.509Z"
+    }
+  ]
+}
